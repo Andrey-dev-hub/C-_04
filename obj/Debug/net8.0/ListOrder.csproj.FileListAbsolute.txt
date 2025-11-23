@@ -1,0 +1,14 @@
+C:\Projetos\PrimeiroProjeto\ListOrder\bin\Debug\net8.0\ListOrder.exe
+C:\Projetos\PrimeiroProjeto\ListOrder\bin\Debug\net8.0\ListOrder.deps.json
+C:\Projetos\PrimeiroProjeto\ListOrder\bin\Debug\net8.0\ListOrder.runtimeconfig.json
+C:\Projetos\PrimeiroProjeto\ListOrder\bin\Debug\net8.0\ListOrder.dll
+C:\Projetos\PrimeiroProjeto\ListOrder\bin\Debug\net8.0\ListOrder.pdb
+C:\Projetos\PrimeiroProjeto\ListOrder\obj\Debug\net8.0\ListOrder.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projetos\PrimeiroProjeto\ListOrder\obj\Debug\net8.0\ListOrder.AssemblyInfoInputs.cache
+C:\Projetos\PrimeiroProjeto\ListOrder\obj\Debug\net8.0\ListOrder.AssemblyInfo.cs
+C:\Projetos\PrimeiroProjeto\ListOrder\obj\Debug\net8.0\ListOrder.csproj.CoreCompileInputs.cache
+C:\Projetos\PrimeiroProjeto\ListOrder\obj\Debug\net8.0\ListOrder.dll
+C:\Projetos\PrimeiroProjeto\ListOrder\obj\Debug\net8.0\refint\ListOrder.dll
+C:\Projetos\PrimeiroProjeto\ListOrder\obj\Debug\net8.0\ListOrder.pdb
+C:\Projetos\PrimeiroProjeto\ListOrder\obj\Debug\net8.0\ListOrder.genruntimeconfig.cache
+C:\Projetos\PrimeiroProjeto\ListOrder\obj\Debug\net8.0\ref\ListOrder.dll
